@@ -1,0 +1,5 @@
+models/
+*.mp4
+*.csv
+__pycache__/
+CLAUDE.md
